@@ -1,0 +1,11 @@
+https://docs.google.com/document/d/1ovxH4rloUKeSNep2RE6u-Ym-05YfLydFI_PnpZWJjrU/edit?tab=t.0
+
+Attempted to fetch the document programmatically but it requires Google sign-in or restricted permissions. I couldn't access the document content.
+
+What I did next:
+- Created a Mobile App Assignment template file (MobileApp_Assignment.md) based on common mobile app assignment requirements.
+
+If you want the exact doc content included, please either:
+1) Make the Google Doc shareable to 'Anyone with the link can view', or
+2) Copy & paste the document content here, or
+3) Export the doc as PDF/DOCX and upload it.
